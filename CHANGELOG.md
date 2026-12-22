@@ -1,3 +1,11 @@
+# [3.0.0](https://github.com/audunru/monolog-pushover/compare/v2.1.1...v3.0.0) (2026-12-22)
+
+* feat!: require PHP 8.4 ([#94](https://github.com/audunru/monolog-pushover/issues/94)) ([17167f3](https://github.com/audunru/monolog-pushover/commit/17167f3c277f3ae5bca68b4c489d58eb49794895))
+
+### BREAKING CHANGES
+
+* PHP 8.4 is now the minimum required version.
+
 ## [2.1.1](https://github.com/audunru/monolog-pushover/compare/v2.1.0...v2.1.1) (2026-11-13)
 
 
